@@ -62,7 +62,7 @@ I'm an entrepreneur, web developer, and penetration tester from Nigeria. I enjoy
 
 If you have an interesting project, need help shipping a secure web platform, or want to collaborate, feel free to reach out.
 
-- Email: [alfaonuche@gmail.com](mailto:alfaonuche@gmail.com)
+- Email: [emma.nuelalfa@outlook.com](mailto:emma.nuelalfa@outlook.com)
 - LinkedIn: [Emmanuel Onuche Alfa](https://linkedin.com/in/onu-che)
 - X: [@ayalphacode](https://x.com/ayalphacode)
 
