@@ -1,69 +1,73 @@
-# 💫 About Me
-
-Hi, I'm Emmanuel Onuche Alfa, a relentless entrepreneur, web developer, and penetration tester.<br>
-I build, break, and improve systems, with a passion for solving real-world problems and pushing technology beyond the obvious.<br>
-🚀 Currently, I’m focused on building secure, scalable web platforms and helping others achieve more with technology.
+# Emmanuel Onuche Alfa
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/2KKyyYrb)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ayalphacode)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue.svg?logo=linkedin)](https://linkedin.com/in/onu-che)
-[![Gmail](https://img.shields.io/badge/Gmail-d14836?style=flat&logo=gmail&logoColor=white)](mailto:alfaonuche@gmail.com)
+[![Header](https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Emmanuel%20Onuche%20Alfa&fontSize=42&fontColor=ffffff&color=0:0f2027,50:203a43,100:2c5364)](https://github.com/onu-che)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Backend+Developer;Penetration+Tester;Web+Developer;Building+secure%2C+scalable+systems)](https://git.io/typing-svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/onu-che)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ayalphacode)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alfaonuche@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/2KKyyYrb)
 
 </div>
 
----
+## About Me
 
-## 🏆 Featured Projects
+I'm an entrepreneur, web developer, and penetration tester from Nigeria. I enjoy turning complex problems into practical, reliable solutions and learning how systems work by building and testing them.
 
-- **[AY Networks](https://aynetworks.online):** Platform delivering Starlink internet vouchers, enabling seamless voucher management and access.
-- **[Cleaning Expert BT Website](https://cleaningexpertbt.com.au):** A web platform presenting modern UI/UX and backend logic for cleaning services.
-- **[More projects...](https://github.com/onu-che?tab=repositories)**
-> *Want something featured here? Reach out!*
+- Building secure, scalable web platforms
+- Exploring offensive security and defensive engineering
+- Improving backend architecture and real-world developer workflows
+- Open to freelance work, collaboration, and security-focused opportunities
 
----
+## Tech Stack
 
-## 💻 Tech Stack
+<div align="center">
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=yellow)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Shell](https://img.shields.io/badge/shell-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-<!-- Add more as needed -->
+[![My Skills](https://skillicons.dev/icons?i=python,html,css,js,php,mysql,docker,linux,git,github&theme=dark)](https://skillicons.dev)
 
----
+</div>
 
-## 📊 GitHub Stats
+## Featured Work
 
-![](https://github-readme-stats.vercel.app/api?username=onu-che&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://nirzak-streak-stats.vercel.app/?user=onu-che&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=onu-che&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+| Project | Description |
+|---|---|
+| [AY Networks](https://aynetworks.online) | Starlink internet voucher platform for seamless voucher management and access. |
+| [Cleaning Expert BT](https://cleaningexpertbt.com.au) | Modern web platform for a professional cleaning service. |
+| [Departmental Portal](https://github.com/onu-che/departmental-portal) | Official portal project for the I.F.T. Department. |
+| [SignalMapper](https://github.com/onu-che/SignalMapper) | Open-source project for signal mapping and analysis. |
 
----
+## What I'm Working On
 
-## 🏅 Achievements & Trophies
+- Strengthening backend and API development skills
+- Applying offensive security techniques to safer, more resilient systems
+- Building open-source tools that solve practical problems
+- Improving DevOps, containerization, and deployment workflows
 
-![](https://github-profile-trophy.vercel.app/?username=onu-che&theme=dracula&no-frame=false&no-bg=true&margin-w=4)
+## GitHub Activity
 
----
+<div align="center">
 
-## ✍️ Random Dev Quote
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=onu-che&theme=dark&hide_border=true&show_icons=true&include_all_commits=true&count_private=true)](https://github.com/onu-che)
+[![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=onu-che&theme=dark&hide_border=true)](https://github.com/onu-che)
 
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=gruvbox)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=onu-che&theme=dark&hide_border=true&layout=compact)](https://github.com/onu-che)
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=onu-che&theme=dracula&no-frame=true&no-bg=true&margin-w=4)](https://github.com/onu-che)
 
----
+</div>
 
-## 🤝 Let’s Connect or Collaborate!
+## Connect
 
-- 💼 Open to freelance, challenging collaborations, and full-time opportunities.
-- 🧑‍💻 Interested in cybersecurity, backend systems, and open source.
-- 📬 DM me on Twitter/X or email me at emma.nuelalfa@outlook.com | I love meeting fellow builders!
+If you have an interesting project, need help shipping a secure web platform, or want to collaborate, feel free to reach out.
 
----
+- Email: [alfaonuche@gmail.com](mailto:alfaonuche@gmail.com)
+- LinkedIn: [Emmanuel Onuche Alfa](https://linkedin.com/in/onu-che)
+- X: [@ayalphacode](https://x.com/ayalphacode)
 
-[![](https://visitcount.itsvg.in/api?id=onu-che&icon=0&color=3)](https://visitcount.itsvg.in)
+<div align="center">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![Profile Views](https://visitcount.itsvg.in/api?id=onu-che&icon=5&color=6)](https://visitcount.itsvg.in)
+
+</div>
