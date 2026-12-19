@@ -34,7 +34,7 @@ I'm an entrepreneur, web developer, and penetration tester from Nigeria. I enjoy
 
 | Project | Description |
 |---|---|
-| [AY Networks](https://aynetworks.online) | Starlink internet voucher platform for seamless voucher management and access. |
+| [AY Networks](https://aynetworks.vokoza.com) | Starlink internet voucher platform for seamless voucher management and access. |
 | [Cleaning Expert BT](https://cleaningexpertbt.com.au) | Modern web platform for a professional cleaning service. |
 | [Departmental Portal](https://github.com/onu-che/departmental-portal) | Official portal project for the I.F.T. Department. |
 | [SignalMapper](https://github.com/onu-che/SignalMapper) | Open-source project for signal mapping and analysis. |
